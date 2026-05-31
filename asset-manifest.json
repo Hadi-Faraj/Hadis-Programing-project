@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Hadis-Programing-project/static/css/main.2c0eda22.css",
+    "main.js": "/Hadis-Programing-project/static/js/main.036b28b3.js",
+    "static/media/bootstrap-icons.woff?": "/Hadis-Programing-project/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/Hadis-Programing-project/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/Hadis-Programing-project/index.html",
+    "main.2c0eda22.css.map": "/Hadis-Programing-project/static/css/main.2c0eda22.css.map",
+    "main.036b28b3.js.map": "/Hadis-Programing-project/static/js/main.036b28b3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2c0eda22.css",
+    "static/js/main.036b28b3.js"
+  ]
+}
